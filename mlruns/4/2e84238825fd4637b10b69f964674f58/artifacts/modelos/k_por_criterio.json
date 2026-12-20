@@ -1,0 +1,1 @@
+{"columns":["modelo","silueta","dunn","calinski_harabasz","davies_bouldin","estabilidad_ari","apn","adm","gap"],"data":[["kmeans",3,4,9,7,4,4,4,4],["kmedoids",3,4,8,5,3,3,3,4],["ward_libre",4,4,9,4,10,3,10,4],["ward_zonas",6,3,5,3,10,3,9,5],["ward_zonas_y_orillas",7,10,8,6,3,3,3,7]]}

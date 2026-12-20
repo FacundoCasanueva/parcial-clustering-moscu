@@ -1,0 +1,12 @@
+# Entorno virtual y archivos temporales
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Caché de descargas de OpenStreetMap (osmnx)
+cache/
+
+# Mapas y gráficos 3D que el notebook genera en la raíz al ejecutarse
+# (las versiones registradas están en mlruns/)
+/*.html
